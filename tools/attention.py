@@ -2,7 +2,7 @@
 """Find the moments in a video ad where nothing moves on screen.
 
     python tools/attention.py ad.mp4 --hook
-    python tools/attention.py ad.mp4 --warn 2 --max 3 --hold 55.6-60
+    python tools/attention.py ad.mp4 --warn 2 --max 3 --hold 26-30
 
 Frames are scaled down to 160x90 so film grain does not count as motion. A frame is
 "still" when it is almost identical to the one before it.

@@ -1,6 +1,6 @@
 # ad-video-qa
 
-Small tools I use with Claude Code to check a video ad before it goes live.
+Small tools that let Claude Code check a video ad before it goes live.
 
 I'm a media buyer. A lot of ads lose people in the first seconds, or in a part where nothing happens on screen. I wanted Claude Code to catch that on its own, fix it, and check again, so I built these.
 
